@@ -1,11 +1,11 @@
 public class Paciente {
-    private String id;
+    private int id;
     private int sistole;
     private int diastole;
     private int frequenciaCardiaca;
     private int qtdVezes;
 
-    public Paciente(String id) {
+    public Paciente(int id) {
         this.id = id;
         this.diastole = 0;
         this.sistole = 0;
@@ -13,10 +13,10 @@ public class Paciente {
         this.qtdVezes = 0;
     }
 
-    public String getId() {
+    public int getId() {
         return id;
     }
-    public void setId(String id) {
+    public void setId(int id) {
         this.id = id;
     }
     public int getSistole() {

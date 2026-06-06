@@ -1,9 +1,10 @@
 public class FilaPacientes {
 
-    private int qtdPaciente;
+    public int qtdPaciente;
+
 
         private class No {
-            int dado;
+            Paciente dado;
             No prox;
         }
 
@@ -15,7 +16,8 @@ public class FilaPacientes {
         public boolean isEmpty() {
             return (ini == null && fim == null);
         }
-        public void enqueue(int elem) {
+        public void enqueue(Paciente elem) {
+            qtdPaciente++;
             No novo = new No();
             novo.dado = elem;
             novo.prox = null;
@@ -26,15 +28,16 @@ public class FilaPacientes {
             }
             fim = novo;
         }
-        public int dequeue(){
-            int valor = ini.dado;
+        public Paciente dequeue(){
+            qtdPaciente--;
+            Paciente valor = ini.dado;
             ini = ini.prox;
             if (ini == null){
                 fim = null;
             }
             return valor;
         }
-        public int first(){
+        public Paciente first(){
             return ini.dado;
         }
 
